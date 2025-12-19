@@ -1,0 +1,1 @@
+#aça uma função Python que implementa corretamente filtrar_aprovados(alunos), que recebe uma lista de tuplas (nome, nota) e retorna uma nova lista apenas com os nomes dos alunos com nota maior ou igual a 7.  

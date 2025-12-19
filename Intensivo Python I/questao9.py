@@ -1,0 +1,1 @@
+ #ada a string texto = "Aprender_Python", qual comando de fatiamento (slicing) extrai e imprime a substring "Python"?  

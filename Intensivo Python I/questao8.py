@@ -1,0 +1,1 @@
+#screva um código Python que implementa corretamente a lógica: use while para ler números do usuário, pare imediatamente se o número for negativo (<0) e pule a impressão se for zero (0), usando break e continue.

@@ -1,0 +1,1 @@
+#Considere o código: def soma(a, b): c = a + b; return c. Qual erro ocorre ao tentar acessar a variável c (ex: print(c)) logo após a definição da função, e qual conceito o explica?  
